@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@300;400;700&family=Manrope:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -73,4 +74,39 @@ body {
   .slider::-moz-range-track {
     background: #374151;
   }
+}
+
+/* Custom font classes */
+.font-libre-caslon {
+  font-family: 'Libre Caslon Text', serif;
+}
+
+.font-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Video optimization */
+video {
+  filter: contrast(1.1) brightness(0.9);
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
 }
